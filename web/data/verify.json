@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-11-27T20:13:58+00:00",
- "status": "warn",
+ "generated_at": "2026-12-01T00:25:02+00:00",
+ "status": "fail",
  "summary": {
   "pass": 7,
-  "warn": 3,
-  "fail": 0
+  "warn": 2,
+  "fail": 1
  },
  "checks": [
   {
    "id": "recon_rev",
    "group": "跨來源對帳",
    "label": "月營收（證交所 vs 公開資訊觀測站）",
-   "status": "warn",
-   "detail": "997 家可對照，2 家不一致（0.20%）；例：6472 1,989,583 vs 1,975,135、3593 60,250 vs 54,083",
+   "status": "fail",
+   "detail": "997 家可對照，959 家不一致（96.19%）；例：2845 1,154,879 vs 1,143,908、8101 40,036 vs 25,872、4764 244,869 vs 267,871",
    "metric": {
     "compared": 997,
-    "mismatch": 2
+    "mismatch": 959
    }
   },
   {
@@ -44,7 +44,7 @@
    "group": "時效性",
    "label": "資料新鮮度（台股）",
    "status": "pass",
-   "detail": "股價 2026-11-27（0 天前）；月營收 11510",
+   "detail": "股價 2026-11-30（1 天前）；月營收 11510",
    "metric": {}
   },
   {
@@ -73,7 +73,7 @@
    "group": "時效性",
    "label": "資料新鮮度（美股）",
    "status": "pass",
-   "detail": "股價 2026-11-27（0 天前）",
+   "detail": "股價 2026-11-30（1 天前）",
    "metric": {}
   },
   {
@@ -103,9 +103,9 @@
    "group": "連續性",
    "label": "與前次結果比較",
    "status": "warn",
-   "detail": "2 項分數大幅跳動：台股 玻璃陶瓷 short 87→45；美股 原物料 short 40→80",
+   "detail": "11 項分數大幅跳動：台股 半導體業 short 13→97；台股 電子零組件業 short 3→52；台股 其他 short 77→23；台股 電機機械 short 32→94",
    "metric": {
-    "jumps": 2
+    "jumps": 11
    }
   }
  ]
