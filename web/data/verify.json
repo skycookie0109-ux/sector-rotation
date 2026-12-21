@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T16:54:27+00:00",
+ "generated_at": "2026-12-21T20:25:02+00:00",
  "status": "warn",
  "summary": {
-  "pass": 8,
-  "warn": 2,
+  "pass": 9,
+  "warn": 1,
   "fail": 0
  },
  "checks": [
@@ -12,9 +12,9 @@
    "group": "跨來源對帳",
    "label": "月營收（證交所 vs 公開資訊觀測站）",
    "status": "pass",
-   "detail": "998 家可對照，0 家不一致（0.00%）",
+   "detail": "997 家可對照，0 家不一致（0.00%）",
    "metric": {
-    "compared": 998,
+    "compared": 997,
     "mismatch": 0
    }
   },
@@ -23,9 +23,9 @@
    "group": "跨來源對帳",
    "label": "季報營收（證交所 vs 公開資訊觀測站）",
    "status": "pass",
-   "detail": "1,054 家可對照，0 家不一致（0.00%）",
+   "detail": "1,056 家可對照，0 家不一致（0.00%）",
    "metric": {
-    "compared": 1054,
+    "compared": 1056,
     "mismatch": 0
    }
   },
@@ -44,7 +44,7 @@
    "group": "時效性",
    "label": "資料新鮮度（台股）",
    "status": "pass",
-   "detail": "股價 2026-12-18（0 天前）；月營收 11511",
+   "detail": "股價 2026-12-21（0 天前）；月營收 11511",
    "metric": {}
   },
   {
@@ -73,7 +73,7 @@
    "group": "時效性",
    "label": "資料新鮮度（美股）",
    "status": "pass",
-   "detail": "股價 2026-12-18（0 天前）",
+   "detail": "股價 2026-12-21（0 天前）",
    "metric": {}
   },
   {
@@ -102,10 +102,10 @@
    "id": "continuity",
    "group": "連續性",
    "label": "與前次結果比較",
-   "status": "warn",
-   "detail": "1 項分數大幅跳動：美股 公用事業 short 50→10",
+   "status": "pass",
+   "detail": "沒有異常跳動（門檻 40 分）",
    "metric": {
-    "jumps": 1
+    "jumps": 0
    }
   }
  ]
